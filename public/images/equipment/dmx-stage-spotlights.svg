@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141418"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="beamWarm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <!-- Light beams -->
+  <polygon points="210,198 110,460 310,460" fill="url(#beamWarm)"/>
+  <polygon points="400,198 295,460 505,460" fill="url(#beamRed)"/>
+  <polygon points="590,198 490,460 690,460" fill="url(#beamWarm)"/>
+  <!-- Overhead Aluminum Truss Bar -->
+  <rect x="80" y="96" width="640" height="28" fill="none" stroke="#52525b" stroke-width="4"/>
+  <path d="M 80 124 L 112 96 L 144 124 L 176 96 L 208 124 L 240 96 L 272 124 L 304 96 L 336 124 L 368 96 L 400 124 L 432 96 L 464 124 L 496 96 L 528 124 L 560 96 L 592 124 L 624 96 L 656 124 L 688 96 L 720 124" fill="none" stroke="#3f3f46" stroke-width="2"/>
+  <!-- 3 DMX Spotlight Fixtures -->
+  <g transform="translate(210, 124)">
+    <rect x="-6" y="0" width="12" height="16" fill="#52525b"/>
+    <path d="M -28 16 L 28 16 L 28 54 L 18 54 L 18 24 L -18 24 L -18 54 L -28 54 Z" fill="#27272a"/>
+    <rect x="-24" y="28" width="48" height="44" rx="4" fill="#18181c" stroke="#3f3f46" stroke-width="2"/>
+    <ellipse cx="0" cy="72" rx="22" ry="6" fill="#fde68a" fill-opacity="0.9"/>
+  </g>
+  <g transform="translate(400, 124)">
+    <rect x="-6" y="0" width="12" height="16" fill="#52525b"/>
+    <path d="M -28 16 L 28 16 L 28 54 L 18 54 L 18 24 L -18 24 L -18 54 L -28 54 Z" fill="#27272a"/>
+    <rect x="-24" y="28" width="48" height="44" rx="4" fill="#18181c" stroke="#3f3f46" stroke-width="2"/>
+    <ellipse cx="0" cy="72" rx="22" ry="6" fill="#e11d48" fill-opacity="0.95"/>
+  </g>
+  <g transform="translate(590, 124)">
+    <rect x="-6" y="0" width="12" height="16" fill="#52525b"/>
+    <path d="M -28 16 L 28 16 L 28 54 L 18 54 L 18 24 L -18 24 L -18 54 L -28 54 Z" fill="#27272a"/>
+    <rect x="-24" y="28" width="48" height="44" rx="4" fill="#18181c" stroke="#3f3f46" stroke-width="2"/>
+    <ellipse cx="0" cy="72" rx="22" ry="6" fill="#fde68a" fill-opacity="0.9"/>
+  </g>
+  <text x="36" y="46" font-family="monospace" font-size="13" fill="#a1a1aa" letter-spacing="2">LIGHTING // DMX512 STAGE SPOTLIGHTS</text>
+  <text x="764" y="466" text-anchor="end" font-family="monospace" font-size="12" fill="#71717a">KIBLA2LAB</text>
+</svg>

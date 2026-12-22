@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f2ef"/>
+      <stop offset="100%" stop-color="#e3e3de"/>
+    </linearGradient>
+    <linearGradient id="handle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#323238"/>
+      <stop offset="45%" stop-color="#18181c"/>
+      <stop offset="100%" stop-color="#0d0d10"/>
+    </linearGradient>
+    <radialGradient id="grille" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#a1a1aa"/>
+      <stop offset="60%" stop-color="#52525b"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0a0a0c" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <!-- 4 handheld dynamic microphones in crisp Swiss grid -->
+  <g transform="translate(185, 0)">
+    <ellipse cx="0" cy="402" rx="34" ry="8" fill="#0a0a0c" fill-opacity="0.1"/>
+    <path d="M -16 175 L 16 175 L 11 392 L -11 392 Z" fill="url(#handle)"/>
+    <circle cx="0" cy="146" r="32" fill="url(#grille)"/>
+    <rect x="-32" y="143" width="64" height="6" fill="#d4d4d8"/>
+    <rect x="-15" y="185" width="30" height="5" fill="#e11d48"/>
+  </g>
+  <g transform="translate(328, 0)">
+    <ellipse cx="0" cy="402" rx="34" ry="8" fill="#0a0a0c" fill-opacity="0.1"/>
+    <path d="M -16 175 L 16 175 L 11 392 L -11 392 Z" fill="url(#handle)"/>
+    <circle cx="0" cy="146" r="32" fill="url(#grille)"/>
+    <rect x="-32" y="143" width="64" height="6" fill="#d4d4d8"/>
+    <rect x="-15" y="185" width="30" height="5" fill="#3f3f46"/>
+  </g>
+  <g transform="translate(472, 0)">
+    <ellipse cx="0" cy="402" rx="34" ry="8" fill="#0a0a0c" fill-opacity="0.1"/>
+    <path d="M -16 175 L 16 175 L 11 392 L -11 392 Z" fill="url(#handle)"/>
+    <circle cx="0" cy="146" r="32" fill="url(#grille)"/>
+    <rect x="-32" y="143" width="64" height="6" fill="#d4d4d8"/>
+    <rect x="-15" y="185" width="30" height="5" fill="#3f3f46"/>
+  </g>
+  <g transform="translate(615, 0)">
+    <ellipse cx="0" cy="402" rx="34" ry="8" fill="#0a0a0c" fill-opacity="0.1"/>
+    <path d="M -16 175 L 16 175 L 11 392 L -11 392 Z" fill="url(#handle)"/>
+    <circle cx="0" cy="146" r="32" fill="url(#grille)"/>
+    <rect x="-32" y="143" width="64" height="6" fill="#d4d4d8"/>
+    <rect x="-15" y="185" width="30" height="5" fill="#3f3f46"/>
+  </g>
+  <text x="36" y="46" font-family="monospace" font-size="13" fill="#52525b" letter-spacing="2">AUDIO // 4× HANDHELD DYNAMIC MICS</text>
+  <text x="764" y="466" text-anchor="end" font-family="monospace" font-size="12" fill="#71717a">KIBLA2LAB</text>
+</svg>

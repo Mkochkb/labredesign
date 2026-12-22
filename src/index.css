@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Space Grotesk", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Swiss Architectural Light Palette */
+  --color-paper: #f8f8f6;
+  --color-surface: #ffffff;
+  --color-ink: #0a0a0c;
+  --color-muted: #52525b;
+  --color-hairline: #e4e4e7;
+
+  /* Media-Art Gallery Dark Palette */
+  --color-obsidian: #09090b;
+  --color-studio: #111114;
+  --color-chalk: #fafafa;
+  --color-ash: #a1a1aa;
+  --color-hairline-dark: #27272a;
+
+  /* High-Tech & Editorial Accents */
+  --color-signal: #e11d48;
+  --color-signal-hover: #be123c;
+  --color-tech-amber: #d97706;
+  --color-tech-amber-dark: #f59e0b;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 4.5rem;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  /* Hide native browser search cancel icon so our custom clear button stands alone */
+  input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+}
+
+/* Subtle architectural grid background for hero & placeholders */
+.bg-swiss-grid {
+  background-size: 32px 32px;
+  background-image:
+    linear-gradient(to right, rgba(10, 10, 12, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 10, 12, 0.045) 1px, transparent 1px);
+}
+
+.dark .bg-swiss-grid {
+  background-image:
+    linear-gradient(to right, rgba(250, 250, 250, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(250, 250, 250, 0.05) 1px, transparent 1px);
+}
+
+.bg-micro-grid {
+  background-size: 16px 16px;
+  background-image:
+    linear-gradient(to right, rgba(10, 10, 12, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 10, 12, 0.05) 1px, transparent 1px);
+}
+
+.dark .bg-micro-grid {
+  background-image:
+    linear-gradient(to right, rgba(250, 250, 250, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(250, 250, 250, 0.06) 1px, transparent 1px);
+}
